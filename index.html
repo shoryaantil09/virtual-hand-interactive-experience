@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Hand Tracking Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Hand Tracking Experience</h1>
+
+        <p id="status">Starting...</p>
+
+        <div class="camera-container">
+
+            <video
+                id="video"
+                autoplay
+                playsinline>
+            </video>
+
+            <canvas id="canvas"></canvas>
+            <div id="hookah">
+                <div id="hookah-base"></div>
+                <div id="hookah-hose-connection"></div>
+                <div id="hookah-stem">
+                    <div id="hookah-wrap"></div>
+                </div>
+            </div>
+
+            <svg id="hose-svg">
+                <path id="hose-shadow"></path>
+                <path id="hose-main"></path>
+                <path id="hose-highlight"></path>
+            </svg>
+
+            <div id="pipe">
+                <div id="pipe-handle"></div>
+            </div>
+            <div id="held-effect"></div>
+            <div id="particles"></div>
+            <div id="smoke"></div>
+
+        </div>
+
+
+        <div class="info">
+
+            <div class="card">
+
+                <span>Gesture</span>
+
+                <strong id="gesture">
+                    Waiting...
+                </strong>
+
+            </div>
+
+
+            <div class="card">
+
+                <span>Tracking</span>
+
+                <strong id="tracking">
+                    Searching...
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script
+        type="module"
+        src="script.js">
+    </script>
+
+</body>
+
+</html>
